@@ -1,5 +1,5 @@
 {
-  "classification_version": "2026-10-15-v2",
+  "classification_version": "2026-12-20-v3",
   "primary_categories": [
     "人力資源策略與組織規劃",
     "人才招募與任用",
@@ -7,7 +7,7 @@
     "員工體驗、獎酬與留任",
     "人資營運與治理"
   ],
-  "article_count": 123,
+  "article_count": 151,
   "articles": {
     "360-recruitment": {
       "primary_category": "人才招募與任用",
@@ -21,7 +21,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -39,7 +39,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -57,7 +57,7 @@
         "實務框架",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -74,7 +74,24 @@
         "基礎概念",
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "adoption-of-ai-in-hr": {
+      "primary_category": "人資營運與治理",
+      "topic_tags": [
+        "人資科技與數位化"
+      ],
+      "cross_domain_tags": [
+        "AI 與自動化",
+        "HR 科技與數位轉型"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "操作步驟"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -91,7 +108,7 @@
       "content_types": [
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -105,7 +122,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -122,7 +139,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -140,7 +157,23 @@
         "研究與統計",
         "趨勢觀察"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "ai-agents-for-hr": {
+      "primary_category": "人資營運與治理",
+      "topic_tags": [
+        "人資科技與數位化"
+      ],
+      "cross_domain_tags": [
+        "AI 與自動化"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "企業案例"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -158,7 +191,7 @@
       "content_types": [
         "工具評比"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -177,7 +210,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -196,7 +229,26 @@
       "content_types": [
         "操作步驟"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "ai-fatigue": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "福利、福祉與彈性工作"
+      ],
+      "cross_domain_tags": [
+        "AI 與自動化",
+        "治理、倫理與風險"
+      ],
+      "lifecycle_tags": [
+        "工作與貢獻"
+      ],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -215,7 +267,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -234,7 +286,7 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -253,7 +305,7 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -272,7 +324,25 @@
         "操作步驟",
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "ai-in-learning-and-development": {
+      "primary_category": "人才發展與績效管理",
+      "topic_tags": [
+        "學習與技能發展"
+      ],
+      "cross_domain_tags": [
+        "AI 與自動化"
+      ],
+      "lifecycle_tags": [
+        "學習成長"
+      ],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -291,7 +361,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -309,7 +379,7 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -329,7 +399,7 @@
         "操作步驟",
         "工具評比"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -346,7 +416,7 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -364,7 +434,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -382,7 +452,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -398,7 +468,7 @@
       "content_types": [
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -414,7 +484,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -435,7 +505,7 @@
         "工具評比",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -454,7 +524,7 @@
         "範本",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -468,7 +538,25 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "cultural-transformation": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "組織文化與 DEIB"
+      ],
+      "cross_domain_tags": [
+        "組織變革"
+      ],
+      "lifecycle_tags": [
+        "敬業連結"
+      ],
+      "content_types": [
+        "完整指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -488,7 +576,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -505,7 +593,7 @@
         "基礎概念",
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -524,7 +612,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -540,7 +628,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -559,7 +647,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -580,7 +668,7 @@
         "操作步驟",
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -598,7 +686,7 @@
       "content_types": [
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -618,7 +706,7 @@
         "企業案例",
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -640,7 +728,25 @@
         "指標與公式",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "employee-engagement-model": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "員工敬業與傾聽"
+      ],
+      "cross_domain_tags": [
+        "Employee Experience"
+      ],
+      "lifecycle_tags": [
+        "敬業連結"
+      ],
+      "content_types": [
+        "實務框架"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -659,7 +765,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -677,7 +783,7 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -695,7 +801,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -713,7 +819,7 @@
       "content_types": [
         "操作步驟"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -733,7 +839,7 @@
       "content_types": [
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -753,7 +859,7 @@
       "content_types": [
         "研究與統計"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -774,7 +880,7 @@
         "操作步驟",
         "指標與公式"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -793,7 +899,47 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "employee-feedback": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "員工敬業與傾聽"
+      ],
+      "cross_domain_tags": [
+        "指標與成效衡量",
+        "Employee Experience",
+        "員工聆聽與聲音",
+        "策略與商業連結"
+      ],
+      "lifecycle_tags": [
+        "績效回饋"
+      ],
+      "content_types": [
+        "指標與公式"
+      ],
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "employee-feedback-survey": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "員工敬業與傾聽"
+      ],
+      "cross_domain_tags": [
+        "Employee Experience",
+        "員工聆聽與聲音"
+      ],
+      "lifecycle_tags": [
+        "績效回饋"
+      ],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -808,7 +954,7 @@
         "完整指南",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -826,7 +972,7 @@
         "基礎概念",
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -845,7 +991,7 @@
         "實務框架",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -867,7 +1013,7 @@
         "指標與公式",
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -888,7 +1034,27 @@
         "範本",
         "檢核表"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "employee-personas": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "員工體驗與歷程"
+      ],
+      "cross_domain_tags": [
+        "Employee Experience",
+        "員工旅程與體驗設計"
+      ],
+      "lifecycle_tags": [
+        "敬業連結"
+      ],
+      "content_types": [
+        "操作步驟",
+        "範本"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -908,7 +1074,7 @@
         "完整指南",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -926,7 +1092,7 @@
       "content_types": [
         "操作步驟"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -946,7 +1112,7 @@
       "content_types": [
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -966,7 +1132,7 @@
       "content_types": [
         "指標與公式"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -986,7 +1152,25 @@
         "指標與公式",
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "employee-retention-strategies": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "留任、離職與員工關係"
+      ],
+      "cross_domain_tags": [
+        "指標與成效衡量"
+      ],
+      "lifecycle_tags": [
+        "留任"
+      ],
+      "content_types": [
+        "指標與公式"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1007,7 +1191,45 @@
         "範本",
         "檢核表"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "employee-well-being-and-productivity": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "福利、福祉與彈性工作"
+      ],
+      "cross_domain_tags": [
+        "Employee Experience"
+      ],
+      "lifecycle_tags": [
+        "工作與貢獻",
+        "敬業連結"
+      ],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "employer-brand-experience": {
+      "primary_category": "人才招募與任用",
+      "topic_tags": [
+        "人才吸引與招募"
+      ],
+      "cross_domain_tags": [
+        "Employee Experience",
+        "員工旅程與體驗設計"
+      ],
+      "lifecycle_tags": [
+        "人才吸引"
+      ],
+      "content_types": [
+        "操作步驟"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1021,7 +1243,7 @@
       "content_types": [
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1035,7 +1257,7 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1050,7 +1272,26 @@
         "範本",
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "frontline-employee-engagement": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "員工體驗與歷程",
+        "員工敬業與傾聽"
+      ],
+      "cross_domain_tags": [
+        "Employee Experience"
+      ],
+      "lifecycle_tags": [
+        "敬業連結"
+      ],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1068,7 +1309,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1087,7 +1328,7 @@
       "content_types": [
         "趨勢觀察"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1107,7 +1348,7 @@
         "實務框架",
         "趨勢觀察"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1127,7 +1368,7 @@
         "實務框架",
         "趨勢觀察"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1142,7 +1383,7 @@
         "工具評比",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1160,7 +1401,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1175,7 +1416,7 @@
         "完整指南",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1196,7 +1437,7 @@
         "指標與公式",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1212,7 +1453,7 @@
         "工具評比",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1226,7 +1467,7 @@
       "content_types": [
         "操作步驟"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1246,7 +1487,45 @@
         "操作步驟",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "hr-ai-tools": {
+      "primary_category": "人資營運與治理",
+      "topic_tags": [
+        "人資科技與數位化"
+      ],
+      "cross_domain_tags": [
+        "AI 與自動化",
+        "HR 科技與數位轉型"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "完整指南",
+        "工具評比"
+      ],
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "hr-analytics-dashboard-ai": {
+      "primary_category": "人資營運與治理",
+      "topic_tags": [
+        "人資科技與數位化",
+        "People Analytics"
+      ],
+      "cross_domain_tags": [
+        "People Analytics",
+        "指標與成效衡量",
+        "HR 科技與數位轉型"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "操作步驟",
+        "分析方法"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1261,7 +1540,7 @@
         "範本",
         "趨勢觀察"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1281,7 +1560,7 @@
         "企業案例",
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1298,7 +1577,7 @@
       "content_types": [
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1314,7 +1593,23 @@
       "content_types": [
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "hr-business-partnering": {
+      "primary_category": "人力資源策略與組織規劃",
+      "topic_tags": [
+        "HRBP 與商業夥伴"
+      ],
+      "cross_domain_tags": [
+        "策略與商業連結"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1331,7 +1626,7 @@
         "完整指南",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1346,7 +1641,7 @@
         "工具評比",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1363,7 +1658,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1377,7 +1672,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1395,7 +1690,7 @@
         "範本",
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1409,7 +1704,7 @@
       "content_types": [
         "趨勢觀察"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1425,7 +1720,7 @@
         "實務框架",
         "操作步驟"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1440,7 +1735,7 @@
         "工具評比",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1458,7 +1753,44 @@
         "指標與公式",
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "hr-metrics-examples": {
+      "primary_category": "人資營運與治理",
+      "topic_tags": [
+        "People Analytics"
+      ],
+      "cross_domain_tags": [
+        "People Analytics",
+        "指標與成效衡量"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "指標與公式",
+        "企業案例"
+      ],
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "hr-operating-model-of-the-future": {
+      "primary_category": "人力資源策略與組織規劃",
+      "topic_tags": [
+        "人資策略與營運規劃"
+      ],
+      "cross_domain_tags": [
+        "組織變革",
+        "策略與商業連結"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "實務框架",
+        "操作步驟",
+        "趨勢觀察"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1473,7 +1805,7 @@
         "完整指南",
         "操作步驟"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1488,7 +1820,7 @@
         "工具評比",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1504,7 +1836,7 @@
       "content_types": [
         "法規說明"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1522,7 +1854,7 @@
         "完整指南",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1541,7 +1873,7 @@
       "content_types": [
         "趨勢觀察"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1559,7 +1891,7 @@
         "指標與公式",
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1573,7 +1905,7 @@
       "content_types": [
         "操作步驟"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1591,7 +1923,23 @@
         "企業案例",
         "工具評比"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "hr-technology-trends": {
+      "primary_category": "人資營運與治理",
+      "topic_tags": [
+        "人資科技與數位化"
+      ],
+      "cross_domain_tags": [
+        "HR 科技與數位轉型"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "趨勢觀察"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1606,7 +1954,7 @@
         "實務框架",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1622,7 +1970,7 @@
       "content_types": [
         "工具評比"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1636,7 +1984,7 @@
       "content_types": [
         "趨勢觀察"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1650,7 +1998,7 @@
       "content_types": [
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1667,7 +2015,7 @@
         "指標與公式",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1685,7 +2033,7 @@
         "操作步驟",
         "指標與公式"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1701,7 +2049,7 @@
       "content_types": [
         "基礎概念"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1717,7 +2065,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1735,7 +2083,7 @@
         "工具評比",
         "職涯資訊"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1752,7 +2100,7 @@
         "完整指南",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1772,7 +2120,27 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "new-hire-onboarding-survey-questions": {
+      "primary_category": "人才招募與任用",
+      "topic_tags": [
+        "到職與任用",
+        "員工敬業與傾聽"
+      ],
+      "cross_domain_tags": [
+        "Employee Experience",
+        "員工聆聽與聲音"
+      ],
+      "lifecycle_tags": [
+        "到職融入"
+      ],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1792,7 +2160,7 @@
         "範本",
         "檢核表"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1813,7 +2181,7 @@
       "content_types": [
         "指標與公式"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1832,7 +2200,25 @@
         "操作步驟",
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "organizational-analysis": {
+      "primary_category": "人力資源策略與組織規劃",
+      "topic_tags": [
+        "人力與組織規劃"
+      ],
+      "cross_domain_tags": [
+        "People Analytics",
+        "策略與商業連結"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "基礎概念",
+        "完整指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1850,7 +2236,7 @@
       "content_types": [
         "指標與公式"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1866,7 +2252,23 @@
       "content_types": [
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "performance-management-approaches": {
+      "primary_category": "人才發展與績效管理",
+      "topic_tags": [
+        "績效與目標管理"
+      ],
+      "cross_domain_tags": [],
+      "lifecycle_tags": [
+        "績效回饋"
+      ],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1884,7 +2286,7 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1901,7 +2303,25 @@
         "完整指南",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "psychological-safety-at-work": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "組織文化與 DEIB"
+      ],
+      "cross_domain_tags": [
+        "治理、倫理與風險"
+      ],
+      "lifecycle_tags": [
+        "敬業連結"
+      ],
+      "content_types": [
+        "實務指南"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1921,7 +2341,7 @@
       "content_types": [
         "指標與公式"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1939,7 +2359,7 @@
       "content_types": [
         "操作步驟"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1957,7 +2377,7 @@
       "content_types": [
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1976,7 +2396,7 @@
       "content_types": [
         "工具評比"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -1992,7 +2412,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2009,7 +2429,26 @@
         "企業案例",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "skills-based-organization": {
+      "primary_category": "人力資源策略與組織規劃",
+      "topic_tags": [
+        "人力與組織規劃",
+        "學習與技能發展"
+      ],
+      "cross_domain_tags": [
+        "組織變革"
+      ],
+      "lifecycle_tags": [
+        "學習成長"
+      ],
+      "content_types": [
+        "操作步驟"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2027,7 +2466,46 @@
       "content_types": [
         "指標與公式"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "stay-interviews": {
+      "primary_category": "員工體驗、獎酬與留任",
+      "topic_tags": [
+        "留任、離職與員工關係"
+      ],
+      "cross_domain_tags": [
+        "Employee Experience",
+        "員工聆聽與聲音"
+      ],
+      "lifecycle_tags": [
+        "留任"
+      ],
+      "content_types": [
+        "完整指南"
+      ],
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "talent-management-metrics": {
+      "primary_category": "人才發展與績效管理",
+      "topic_tags": [
+        "職涯、人才盤點與接班",
+        "People Analytics"
+      ],
+      "cross_domain_tags": [
+        "People Analytics",
+        "指標與成效衡量"
+      ],
+      "lifecycle_tags": [
+        "職涯發展"
+      ],
+      "content_types": [
+        "指標與公式"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2046,7 +2524,7 @@
         "企業案例",
         "範本"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2063,7 +2541,7 @@
         "實務框架",
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2077,7 +2555,7 @@
       "content_types": [
         "完整指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2091,7 +2569,7 @@
       "content_types": [
         "實務指南"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2108,7 +2586,7 @@
         "基礎概念",
         "分析方法"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2124,7 +2602,7 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2141,7 +2619,44 @@
       "content_types": [
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "workforce-analytics": {
+      "primary_category": "人資營運與治理",
+      "topic_tags": [
+        "People Analytics"
+      ],
+      "cross_domain_tags": [
+        "People Analytics",
+        "進階分析與預測"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "基礎概念",
+        "完整指南",
+        "分析方法"
+      ],
+      "classification_version": "2026-12-20-v3",
+      "classification_source": "專家主分類＋受控詞彙規則",
+      "needs_review": false
+    },
+    "workforce-analytics-trends": {
+      "primary_category": "人資營運與治理",
+      "topic_tags": [
+        "People Analytics"
+      ],
+      "cross_domain_tags": [
+        "People Analytics",
+        "進階分析與預測"
+      ],
+      "lifecycle_tags": [],
+      "content_types": [
+        "分析方法",
+        "趨勢觀察"
+      ],
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2161,7 +2676,7 @@
         "指標與公式",
         "企業案例"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     },
@@ -2181,7 +2696,7 @@
         "指標與公式",
         "最佳實務"
       ],
-      "classification_version": "2026-10-15-v2",
+      "classification_version": "2026-12-20-v3",
       "classification_source": "專家主分類＋受控詞彙規則",
       "needs_review": false
     }

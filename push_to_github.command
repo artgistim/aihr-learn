@@ -38,17 +38,21 @@ if ! git ls-remote git@github.com:artgistim/aihr-learn.git >/dev/null 2>&1; then
     exit 1
 fi
 
-# 4. 先依母資料庫重打包，避免把還沒裝上靜態讀取的 index.html 推上去
-echo "📄 正在依目前資料庫重新產生 index.html..."
-python3 "$DIR/export_publish.py"
+# 4. 先執行母專案建置與品質檢核，確保最新資料與輕量靜態檔案就緒
+echo "📄 正在依目前資料庫重新建置靜態發布版..."
+if [ -f "$DIR/../build_site.py" ]; then
+    python3 "$DIR/../build_site.py"
+else
+    python3 "$DIR/export_publish.py"
+fi
 
 # 5. 提交與推送
 echo "📝 正在提交最新檔案..."
-git add .
+git add -A
 if git diff-index --quiet HEAD -- 2>/dev/null; then
     echo "無新變更需要 commit。"
 else
-    git commit -m "feat: 發布 AIHR 文章學習與決策藍圖 (全量靜態自給自足版)"
+    git commit -m "feat: 更新 AIHR 文章學習與員工體驗決策平台（輕量靜態架構）"
 fi
 
 echo "🚀 正在推送到 GitHub main 分支..."
