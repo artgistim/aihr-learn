@@ -486,6 +486,7 @@ function plainText(value){
 }
 function inlineMarkdown(value){
  let text=esc(value);
+ text=text.replace(/\[([^\]]+)\]\((#article:([a-z0-9-]+))\)/g,(_,label,_href,slug)=>`<button type="button" class="guide-inline-link" data-open-article="${slug}">${label}</button>`);
  text=text.replace(/\[([^\]]+)\]\((#guide:([a-z0-9-]+))\)/g,(_,label,_href,gid)=>`<button type="button" class="guide-inline-link" data-open-guide="${gid}">${label}</button>`);
  text=text.replace(/\[([^\]]+)\]\(#lifecycle\)/g,(_,label)=>`<button type="button" class="guide-inline-link" data-switch-page="lifecycle">${label}</button>`);
  text=text.replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,(_,label,url)=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`);
@@ -1030,6 +1031,11 @@ function initArticleReader(){
   if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
  });
  $('#guideContent').addEventListener('click',event=>{
+  const art=event.target.closest('[data-open-article]');
+  if(art){
+   openArticle(art.dataset.openArticle);
+   return;
+  }
   const btn=event.target.closest('[data-open-guide]');
   if(btn){
    openGuide(btn.dataset.openGuide,true,true);
